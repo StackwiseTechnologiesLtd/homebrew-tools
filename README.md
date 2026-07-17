@@ -6,6 +6,7 @@ Homebrew tap for [Stackwise Technologies](https://github.com/StackwiseTechnologi
 
 ```bash
 brew tap StackwiseTechnologiesLtd/tools
+brew trust StackwiseTechnologiesLtd/tools   # required by modern Homebrew
 brew install git-recap
 ```
 
