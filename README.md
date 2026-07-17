@@ -1,4 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/StackwiseTechnologiesLtd/git-recap/main/docs/logo.svg" alt="git-recap logo" width="72" height="69" />
+</p>
+
 # homebrew-tools
+
 
 Homebrew tap for [Stackwise Technologies](https://github.com/StackwiseTechnologiesLtd) CLI tools.
 
@@ -36,6 +41,11 @@ More tools will be added here as they are released.
 ---
 
 ## git-recap
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/StackwiseTechnologiesLtd/git-recap/main/docs/logo.svg" alt="git-recap" width="56" height="53" />
+</p>
+
 
 `git-recap` is a lightweight, zero-dependency Bash CLI that reads your local `.git` history and turns recent commits into a standup-ready summary.
 
